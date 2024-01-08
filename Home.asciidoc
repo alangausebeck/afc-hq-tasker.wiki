@@ -1,0 +1,12 @@
+Welcome to the afc-hq-tasker wiki!
+```plantuml
+Bob -> Alice : hello
+Alice -> Bob : hi
+```
+
+[plantuml, format="png", id="myDiagram", width="200px"]
+----
+Bob->Alice : hello
+Alice -> Bob : hi
+----
+
